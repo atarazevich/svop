@@ -49,17 +49,17 @@ Claude installs everything else. You log in to Claude and to GitHub, and answer 
 
 | | |
 |---|---|
-| **16 days** | One orchestrator session, running a live web service. The next four rows are from this session |
-| **152** | Owner messages. About 11 a day. 27% were one-liners like "go" or "yes to both" |
-| **128 / 111** | Commits shipped / issues closed by the teams in those 16 days |
-| **~6** | Times the owner typed into a team's terminal in 16 days |
-| **9** | Production incidents the monitor team found, ticketed and saw fixed on its own |
-| **~1,000** | Reviewer runs, all projects, since August 2026. 95% of reviews flagged at least one problem before code landed; median 6–7 problems flagged per review |
-| **1.4%** | Closed issues reopened: 6 of ~430, all projects, all time |
-| **1.5 → 0.3** | "It's broken" messages per day, before SVOP vs with it. Different products, so read it as a direction |
+| **7 projects** | One orchestrator chat each, 4 Oct to 22 Nov 2026 (49 days). One of them is a web service in production |
+| **661** | Messages the owner typed into the seven orchestrator chats. About 16 on a day he worked. About a quarter were one-liners like "go" or "yes to both". Another 159 requests went by voice through a message router |
+| **878 / 311** | Commits landed on main / issues closed in that time, in the six projects that are on GitHub |
+| **~24** | Times the owner typed into a team's terminal in 49 days. An estimate, read by hand; 10 of them were one evening |
+| **13 of 13** | Tickets the monitor team opened on the production service on its own. All 13 are now closed |
+| **1,918** | Reviewer runs, all projects, since August 2026. Of the 660 code reviews with a readable list of findings, 98% listed at least one problem before code landed; the median was 5 |
+| **8 of 627** | Closed issues that were reopened. Seven repositories, all time |
+| **1.47 → 0.31** | "It's broken" messages per project per working day, before SVOP vs with it. Counted by keyword, on different products, so read it as a direction |
 
-From the author's own products, run with SVOP.
-<sub>Source: the author's git history, issue tracker and session logs; two products, 2026.</sub>
+From the author's own projects, run with SVOP.
+<sub>Source: the author's git history, issue trackers and session logs; seven projects, counted 22 November 2026.</sub>
 
 ## How you work with it
 
