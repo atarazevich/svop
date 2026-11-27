@@ -5,9 +5,11 @@ All work is tracked as issues. A project with a GitHub remote keeps them on GitH
 ## Two states
 
 - **`idea`**: needs exploration or discussion before anyone can act on it. The body describes the problem or the opportunity, not the solution. Add thinking as comments over time.
-- **`ready`**: explored and scoped. A team can build it without a conversation. The body has three parts:
+- **`ready`**: explored and scoped. A team can build it without a conversation. The body has five parts:
+  - **Why**: one sentence, the goal one level up. In a child issue: `Part of #N`, with nothing copied from the parent.
   - **What**: the change in product terms.
   - **How it fits**: affected files, dependencies, integration points, from an `Explore` pass.
+  - **What would stop this plan**: the fact that, if it proves false, means come back before going on. `none known` when there is none.
   - **Done when**: acceptance criteria that someone can observe.
 
 ## GitHub mode
@@ -33,12 +35,13 @@ All work is tracked as issues. A project with a GitHub remote keeps them on GitH
 
 ## Lifecycle
 
-An issue starts as `idea`. To become `ready`, it needs at least one `Explore` pass. Put the findings and the acceptance criteria in the body, then change the state. A `ready` issue goes to a team (`team.md`). When the work is committed, close the issue with a comment that names the commit.
+An issue starts as `idea`. To become `ready`, it needs at least one `Explore` pass. Put the findings and the acceptance criteria in the body, then change the state. A `ready` issue goes to a team (`team.md`). When the work is committed, close the issue with a comment in this form: `Commit:` the hash. `Verified live:` what was checked in the running product, and how. `Not verified:` what was not. A deploy is not a check, and the owner's silence is not a check.
 
 ## Rules
 
 - When a conversation finds future work, offer an issue.
-- Every change to an issue (scope, state, close) gets a comment that says why.
+- Every change to an issue (scope, state, close) gets a comment that says what changed and why. After a surprise or a change of scope, also rewrite the body, so that the body is the current truth.
+- Only what changes the understanding of the task goes into the issue. For example: rejected findings and why, findings that changed the plan, what remains unverified.
 - The session that decides (the orchestrator, or the team's main session that runs the pipeline; never the developer) comments at the moment it decides, not at close. After a judge step: each review point that changed substance, accepted or rejected, one line why; no routine passes or minor bugs. A decision of its own that is not in the body: the decision, one line why. Each round leaves its own comment.
 - When the owner asks "what do we have", list open issues as a table:
 

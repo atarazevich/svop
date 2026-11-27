@@ -15,7 +15,7 @@ A team builds each task through subagents. The task is an issue (`issues-workflo
 6. **Fix.** Send only the accepted findings back to the developer, with the issue and the context. Repeat steps 4 to 6 at most three times. After the third round, report what is still open.
 7. **Bug check.** When the review rounds are done, run the built-in `/code-review` on the whole change, without `--fix`. Its findings go through the judge step. Accepted findings go to the developer as one more round. If the change touches login, payments, user data or secrets, also run the built-in `/security-review`.
 8. **Squash and commit.** One logical change is one commit. Squash the develop-review-fix commits of one change into one before you push, and land it as in `git.md`: squash on the branch, `--ff-only` into main. Different changes stay separate commits. The message says what changed and why, and references the issue (`#N`).
-9. **Close.** Close the issue with a comment that names the commit.
+9. **Close.** Close the issue as `issues-workflow.md` says.
 
 ## When not to use the pipeline
 

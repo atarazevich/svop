@@ -14,7 +14,7 @@ For a team whose row in teams.yaml lists `monitor`. It catches production proble
 ## Steps
 1. **Poll.** The monitor session reads the watcher every minute and looks only at what is new.
 2. **Group.** Many failures with one cause are one incident.
-3. **Ticket.** If an issue for the cause exists, add a comment. If not, open one: What, How it fits, Done when. Facts only.
+3. **Ticket.** If an issue for the cause exists, add a comment. If not, open one (`issues-workflow.md`). Facts only.
 4. **Route.** Send `new task: #N` to the team that owns the area.
 5. **Close the loop.** Check that the failure stopped after the team's fix, then record the incident as closed.
 6. **Escalate** to the orchestrator only when no team clearly owns the problem, or the owner must decide.
