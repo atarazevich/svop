@@ -49,13 +49,15 @@ flowchart TD
 
 - The office never writes in a project's repository. It gives an issue. The project may say no, with one line why.
 - An SVOP change reaches a project the same way: one issue from the office. Nothing is automatic.
-- The office may act on the machine under a project after it told the project.
+- The office may act on the machine under a project after it told that project's orchestrator and agreed the time.
 - The office passes the owner's words unchanged. Its own view goes as a separate note.
-- A batch of points the owner sent together stays together in one issue, and the report comes back in the shape of his request.
+- A batch of points the owner sent together stays together, as one issue or one clearly grouped set, and the report comes back in the shape of his request.
 
 ### What every container has
 
 Claude Code, git, gh and herdr-core. An orchestrator also has the Router channel. The Herdr app is optional: a viewer on the owner's Mac.
+
+The template a new office starts from is `back-office/`.
 
 ## Not settled today
 
